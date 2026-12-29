@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <base href="$FLUTTER_BASE_HREF">
+
+  <meta charset="UTF-8">
+  <meta content="IE=Edge" http-equiv="X-UA-Compatible">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0B0F17">
+
+  <title>Muhammad Hanan Asad — Software Development &amp; DevOps Portfolio</title>
+  <meta name="description" content="Personal portfolio of Muhammad Hanan Asad, Computer Science student at UET Taxila focused on Flutter development, Linux, Docker, cloud deployment, and SAP ERP.">
+  <meta name="author" content="Muhammad Hanan Asad">
+
+  <!-- Open Graph metadata -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Muhammad Hanan Asad — Portfolio">
+  <meta property="og:description" content="Computer Science student at UET Taxila targeting Software Development and DevOps opportunities.">
+
+  <!-- Preconnect for faster non-blocking font resolution -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <!-- iOS meta tags & icons -->
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Hanan Asad">
+  <link rel="apple-touch-icon" href="icons/Icon-192.png">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="favicon.png"/>
+  <link rel="manifest" href="manifest.json">
+
+  <style>
+    html, body {
+      background-color: #0B0F17;
+      margin: 0;
+      padding: 0;
+      height: 100%;
+      width: 100%;
+      overflow-x: hidden;
+    }
+    #app-loader {
+      position: fixed;
+      inset: 0;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 14px;
+      background-color: #0B0F17;
+      color: #94A3B8;
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+      font-size: 13px;
+      letter-spacing: 0.4px;
+      z-index: 9999;
+      transition: opacity 180ms ease-out;
+    }
+    .loader-ring {
+      width: 28px;
+      height: 28px;
+      border: 2.5px solid #1E293B;
+      border-top-color: #34D399;
+      border-radius: 50%;
+      animation: spin 0.75s linear infinite;
+    }
+    @keyframes spin {
+      to { transform: rotate(360deg); }
+    }
+  </style>
+</head>
+<body>
+  <div id="app-loader" aria-label="Loading portfolio">
+    <div class="loader-ring"></div>
+    <span>Hanan Asad</span>
+  </div>
+
+  <script>
+    window.addEventListener('flutter-first-frame', function () {
+      var loader = document.getElementById('app-loader');
+      if (loader) {
+        loader.style.opacity = '0';
+        setTimeout(function () { loader.remove(); }, 180);
+      }
+    });
+  </script>
+  <script src="flutter_bootstrap.js" async></script>
+</body>
+</html>
